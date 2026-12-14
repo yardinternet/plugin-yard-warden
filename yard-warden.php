@@ -9,11 +9,12 @@ declare(strict_types=1);
  *
  * Plugin Name: Yard | Warden
  * Description: Enhanced password and login security for WordPress.
- * Version: 1.0.6
+ * Version: 1.1.0
  * Author: Yard | Digital Agency
  * Author URI: https://www.yard.nl
  * License: GPLv2 or later
  * Text Domain: yard-warden
+ * Network: true
  * Requires at least: 6.3
  * Requires PHP: 7.4
  */
@@ -37,7 +38,7 @@ if (file_exists(__DIR__ . '/vendor/autoload.php')) {
 	$loader->register(false);
 }
 
-define('YARD_WARDEN_VERSION', '1.0.6');
+define('YARD_WARDEN_VERSION', '1.1.0');
 define('YARD_WARDEN_REQUIRED_WP_VERSION', '6.3');
 define('YARD_WARDEN_PLUGIN_FILE', __FILE__);
 define('YARD_WARDEN_PLUGIN_DIR_PATH', plugin_dir_path(YARD_WARDEN_PLUGIN_FILE));

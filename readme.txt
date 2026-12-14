@@ -4,7 +4,7 @@ Tags: security, password, login, brute force, multisite
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,6 +62,9 @@ Yes, via the `yard::warden/limit-login/enabled` filter.
 
 == Changelog ==
 
+= 1.1.0 =
+* Changed plugin to be a network only plugin
+
 = 1.0.6 =
 * Fixed a fatal error on Composer-managed sites (e.g. Bedrock) where the bundled autoloader shadowed the host's copy of shared packages such as psr/log. The bundled autoloader is now appended instead of prepended, so the host's packages take precedence.
 
@@ -86,6 +89,9 @@ Yes, via the `yard::warden/limit-login/enabled` filter.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.0 =
+Now network-only on multisite. Network Activate after updating to cover all sites. No action required on single-site installs.
 
 = 1.0.6 =
 Bugfix for Composer-managed sites that ship their own copy of shared packages, no action required.
