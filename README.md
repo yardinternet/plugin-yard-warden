@@ -7,7 +7,7 @@
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.6
+Stable tag: 1.1.0
 License: EUPL-1.2
 License URI: https://eupl.eu/1.2/en/
 
@@ -33,21 +33,21 @@ composer require plugin/yard-warden
 
 ### Filters
 
-| Filter | Default | Purpose |
-| --- | --- | --- |
-| `yard::warden/password/min-length` | `16` | Minimum character count. |
-| `yard::warden/password/min-score` | `4` | Minimum zxcvbn score (0–4). |
-| `yard::warden/login/generic-error` | `Invalid credentials.` | Replacement login error message. |
-| `yard::warden/login/leaky-error-codes` | `['invalid_username', 'invalid_email', 'incorrect_password']` | WP_Error codes to rewrite. |
-| `yard::warden/onboarding/welcome-subject` | `Welcome to <site>!` | Multisite welcome email subject. |
-| `yard::warden/onboarding/welcome-body` | reset-link body | Full welcome email body. Receives `$user`, `$resetUrl`, original body. |
-| `yard::warden/limit-login/enabled` | `true` | Set to `false` to disable login limiting entirely. |
-| `yard::warden/limit-login/client-ip` | `REMOTE_ADDR` | Override IP detection (e.g. for reverse proxies). |
-| `yard::warden/limit-login/error-message` | `Too many failed login attempts…` | Lockout error shown to the user. |
-| `yard::warden/limit-login/skip-error-codes` | `['expired_session']` | WP_Error codes that do not count as failed attempts. |
-| `yard::warden/limit-login/threshold/{dimension}` | `5` / `50` / `3` | Attempts before lockout per dimension (`ip_user` / `ip` / `username`). |
-| `yard::warden/limit-login/window/{dimension}` | `300` / `3600` / `1500` | Counting window in seconds per dimension. |
-| `yard::warden/limit-login/lockout/{dimension}` | `300` / `3600` / `1500` | Lockout duration in seconds per dimension. |
+| Filter                                           | Default                                                       | Purpose                                                                |
+| ------------------------------------------------ | ------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `yard::warden/password/min-length`               | `16`                                                          | Minimum character count.                                               |
+| `yard::warden/password/min-score`                | `4`                                                           | Minimum zxcvbn score (0–4).                                            |
+| `yard::warden/login/generic-error`               | `Invalid credentials.`                                        | Replacement login error message.                                       |
+| `yard::warden/login/leaky-error-codes`           | `['invalid_username', 'invalid_email', 'incorrect_password']` | WP_Error codes to rewrite.                                             |
+| `yard::warden/onboarding/welcome-subject`        | `Welcome to <site>!`                                          | Multisite welcome email subject.                                       |
+| `yard::warden/onboarding/welcome-body`           | reset-link body                                               | Full welcome email body. Receives `$user`, `$resetUrl`, original body. |
+| `yard::warden/limit-login/enabled`               | `true`                                                        | Set to `false` to disable login limiting entirely.                     |
+| `yard::warden/limit-login/client-ip`             | `REMOTE_ADDR`                                                 | Override IP detection (e.g. for reverse proxies).                      |
+| `yard::warden/limit-login/error-message`         | `Too many failed login attempts…`                             | Lockout error shown to the user.                                       |
+| `yard::warden/limit-login/skip-error-codes`      | `['expired_session']`                                         | WP_Error codes that do not count as failed attempts.                   |
+| `yard::warden/limit-login/threshold/{dimension}` | `5` / `50` / `3`                                              | Attempts before lockout per dimension (`ip_user` / `ip` / `username`). |
+| `yard::warden/limit-login/window/{dimension}`    | `300` / `3600` / `1500`                                       | Counting window in seconds per dimension.                              |
+| `yard::warden/limit-login/lockout/{dimension}`   | `300` / `3600` / `1500`                                       | Lockout duration in seconds per dimension.                             |
 
 ## Policy override example
 
